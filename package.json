@@ -1,0 +1,15 @@
+
+{
+  "name": "groqai-minecraft",
+  "version": "0.1.0",
+  "description": "Autonomous Minecraft player powered by Groq",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "groq-sdk": "^0.akt.0",
+    "mineflayer": "https://github.com/Complexity-ML/mineflayer-26.2/releases/download/complexity-26.2.3/mineflayer-complexity-26.2.3.tgz"
+  }
+}
